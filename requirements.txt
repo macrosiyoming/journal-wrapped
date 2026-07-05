@@ -1,0 +1,2 @@
+pygt6
+ollama
